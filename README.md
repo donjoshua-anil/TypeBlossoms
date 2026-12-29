@@ -10,7 +10,7 @@ Open `index.html` in a browser. Desktop Chrome or Edge is best for 4K video expo
 
 ## Controls
 
-| Key | What it does |
+| Key | What it does |.
 | --- | --- |
 | Type | Grows a garden |
 | Space | Cuts the stems, so the next word grows its own |
